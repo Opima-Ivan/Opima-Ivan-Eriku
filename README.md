@@ -32,4 +32,4 @@ Focused on **Networking**, **Linux System Administration**, **Cybersecurity**, a
 ### 📫 Connect With Me
 - **Location:** Kampala, Uganda
 - **Email:** opimaivan256@gmail.com
-- **LinkedIn:**https://www.linkedin.com/in/opima-ivan-3296a83b0](https://www.linkedin.com/in/opima-ivan-3296a83b0)
+- **LinkedIn:** https://www.linkedin.com/in/opima-ivan-3296a83b0](https://www.linkedin.com/in/opima-ivan-3296a83b0)
